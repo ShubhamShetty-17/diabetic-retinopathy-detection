@@ -1,0 +1,21 @@
+{
+  "model": "MobileNetV2",
+  "dataset": "APTOS",
+  "num_classes": 5,
+  "test_samples": 550,
+  "test_accuracy": 0.7218,
+  "test_loss": 0.7073,
+  "macro_precision": 0.543,
+  "macro_recall": 0.559,
+  "macro_f1": 0.543,
+  "weighted_f1": 0.726,
+  "macro_roc_auc": 0.8964,
+  "micro_roc_auc": 0.9375,
+  "class_roc_auc": {
+    "No DR": 0.9874,
+    "Mild": 0.8813,
+    "Moderate": 0.8706,
+    "Severe": 0.8653,
+    "Proliferative": 0.8775
+  }
+}
