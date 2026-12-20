@@ -56,7 +56,7 @@ These values describe this particular run and split; they are not a guarantee of
 After running the notebook, the following plots are saved under `outputs/`:
 
 - `training_history.png` — training and validation accuracy/loss
-- `confusion_matrices.png` — count and row-normalized confusion matrices
+- `confusion_matrix.png` — count and row-normalized confusion matrices
 - `roc_curves.png` — one-vs-rest ROC curves
 
 If you want to use screenshots captured separately, add them to the `outputs/` folder with the same filenames, or update the image paths below.
